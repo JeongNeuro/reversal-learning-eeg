@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responses to Unannounced Rule Changes in Adults with Developmental Disabilities</title>
+  <meta name="description" content="A community-based pilot study with consumer-grade EEG: reversal learning and resting-state EEG in adults with developmental disabilities, including intellectual disability.">
+  <meta property="og:title" content="Responses to unannounced rule changes in adults with developmental disabilities">
+  <meta property="og:description" content="A community-based pilot study with consumer-grade EEG (bioRxiv, 2026).">
+  <meta property="og:image" content="static/images/fig1_task.jpg">
+
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]});"></script>
+
+  <style>
+    :root { --blue:#2f6fd6; --red:#d23b34; --ink:#1f2328; --muted:#5b6470; --line:#e6e8eb; --soft:#f6f7f9; }
+    body { font-family:'Noto Sans','Noto Sans KR',sans-serif; color:var(--ink); }
+    .publication-title { font-family:'Google Sans',sans-serif; line-height:1.25; }
+    .publication-authors { font-family:'Google Sans',sans-serif; }
+    .publication-authors a { color:var(--blue) !important; }
+    .publication-authors a:hover { text-decoration:underline; }
+    .author-block { display:inline-block; }
+    .venue { font-family:'Google Sans',sans-serif; color:var(--muted); margin-top:.4rem; }
+    .link-block a { margin:.3rem .15rem; }
+    .section { padding:2.5rem 1.5rem; }
+    .section-alt { background:var(--soft); }
+    h2.title.is-3 { font-family:'Google Sans','Noto Sans KR',sans-serif; margin-bottom:1.2rem; }
+    h3.title.is-4 { font-family:'Google Sans','Noto Sans KR',sans-serif; margin-top:1.8rem; }
+    .content p, .content li { line-height:1.75; }
+    .content.has-text-justified p { text-align:justify; }
+    figure.paper-fig { margin:1.5rem 0 .5rem; }
+    figure.paper-fig img { width:100%; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:zoom-in; }
+    figcaption { font-size:.9rem; color:var(--muted); margin-top:.6rem; line-height:1.6; text-align:left; }
+    figcaption b { color:var(--ink); }
+    .teaser .hero-body { padding-top:0; }
+
+    .finding { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1.3rem 1.3rem 1.1rem; height:100%; }
+    .finding .num { font-family:'Google Sans',sans-serif; font-size:1.9rem; font-weight:700; line-height:1.1; }
+    .finding .lbl { font-size:.82rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; margin:.2rem 0 .7rem; }
+    .finding p { font-size:.95rem; line-height:1.6; }
+    .c-blue { color:var(--blue); } .c-red { color:var(--red); } .c-green { color:#1e8e5a; }
+
+    .stats { display:flex; flex-wrap:wrap; gap:.6rem; justify-content:center; margin:1.2rem 0 .3rem; }
+    .stat { background:#fff; border:1px solid var(--line); border-radius:8px; padding:.55rem .9rem; text-align:center; min-width:120px; }
+    .stat b { display:block; font-family:'Google Sans',sans-serif; font-size:1.25rem; }
+    .stat span { font-size:.78rem; color:var(--muted); }
+
+    .sbi-bar { position:relative; height:14px; border-radius:7px; margin:2.2rem 0 .4rem;
+               background:linear-gradient(90deg,var(--red) 0%,#e8e8e8 50%,var(--blue) 100%); }
+    .sbi-dot { position:absolute; top:50%; width:13px; height:13px; border-radius:50%; background:#fff;
+               border:2px solid #333; transform:translate(-50%,-50%); }
+    .sbi-dot span { position:absolute; bottom:16px; left:50%; transform:translateX(-50%); font-size:.72rem; white-space:nowrap; color:#333; }
+    .sbi-ends { display:flex; justify-content:space-between; font-size:.82rem; color:var(--muted); }
+
+    table.feas, table.appx { font-size:.88rem; }
+    table.feas td, table.feas th { vertical-align:middle; }
+    table.appx td, table.appx th { vertical-align:top; }
+    table.appx.num td:not(:first-child), table.appx.num th:not(:first-child) { text-align:right; font-variant-numeric:tabular-nums; }
+    table.appx tr.divider td { border-top:2px solid #b5b9bf; }
+    .tag.is-met { background:#e3f4ea; color:#1e7a4c; }
+    .tag.is-partial { background:#fdf1dc; color:#9a6200; }
+    .tag.is-back { background:#e7eefb; color:#2a56a8; }
+    .tnote { font-size:.8rem; color:var(--muted); line-height:1.6; }
+
+    /* Korean summary */
+    .ko-summary { font-family:'Noto Sans KR',sans-serif; word-break:keep-all; }
+    .ko-summary .content p, .ko-summary .content li { line-height:1.85; }
+    .ko-box { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1.4rem 1.6rem; }
+    .ko-box h4 { font-family:'Noto Sans KR',sans-serif; font-weight:700; font-size:1rem; margin:1.2rem 0 .4rem; color:var(--ink); }
+    .ko-box h4:first-child { margin-top:0; }
+    .ko-badge { display:inline-block; font-size:.75rem; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:.1rem .6rem; margin-bottom:.8rem; }
+
+    /* appendix accordions */
+    details.appx { background:#fff; border:1px solid var(--line); border-radius:8px; margin-bottom:.8rem; }
+    details.appx > summary { cursor:pointer; list-style:none; padding:1rem 1.2rem; font-family:'Google Sans',sans-serif; font-size:1.1rem; font-weight:500; display:flex; justify-content:space-between; align-items:center; }
+    details.appx > summary::-webkit-details-marker { display:none; }
+    details.appx > summary::after { content:'\f078'; font-family:'Font Awesome 6 Free'; font-weight:900; font-size:.8rem; color:var(--muted); transition:transform .2s; }
+    details.appx[open] > summary::after { transform:rotate(180deg); }
+    details.appx > summary small { font-family:'Noto Sans',sans-serif; font-size:.82rem; color:var(--muted); font-weight:400; margin-left:.6rem; }
+    details.appx .appx-body { padding:0 1.2rem 1.2rem; border-top:1px solid var(--line); }
+    details.appx h4 { font-family:'Google Sans',sans-serif; font-size:1rem; font-weight:700; margin:1.3rem 0 .5rem; }
+    details.appx .content p { font-size:.93rem; }
+
+    pre.bib { background:#f5f5f5; border-radius:6px; font-size:.82rem; line-height:1.55; white-space:pre-wrap; }
+    .copy-btn { position:absolute; top:.6rem; right:.6rem; }
+
+    .note-box { border-left:4px solid #c9ced6; background:#fff; padding:.9rem 1.1rem; border-radius:0 6px 6px 0; font-size:.93rem; color:#3b434d; }
+
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,.82); z-index:50; align-items:center; justify-content:center; padding:2rem; cursor:zoom-out; }
+    #lightbox img { max-width:96vw; max-height:92vh; background:#fff; border-radius:4px; }
+    #lightbox.open { display:flex; }
+
+    .footer { padding:2rem 1.5rem 3rem; background:#fafafa; }
+  </style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-2 publication-title">
+            Responses to Unannounced Rule Changes in Adults with Developmental Disabilities:
+            A Community-Based Pilot Study with Consumer-Grade EEG
+          </h1>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://orcid.org/0009-0004-0304-4444" target="_blank">Yunjeong Jeong</a><sup>1,3,†</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://evansuhohyun.netlify.app/" target="_blank">Suho Hyun</a><sup>2</sup>
+            </span>
+          </div>
+
+          <div class="is-size-6 publication-authors" style="margin-top:.5rem;">
+            <span class="author-block"><sup>1</sup>Department of Physical Education, Yonsei University&nbsp;&nbsp;</span>
+            <span class="author-block"><sup>2</sup>Bio-Convergence Major, Yonsei University&nbsp;&nbsp;</span>
+            <span class="author-block"><sup>3</sup>WELORA, Seoul</span>
+          </div>
+          <div class="is-size-7" style="color:var(--muted);margin-top:.3rem;"><sup>†</sup>Corresponding author</div>
+
+          <div class="venue is-size-6">bioRxiv preprint, 2026 &middot; Preregistered on OSF</div>
+
+          <div class="publication-links link-block" style="margin-top:1rem;">
+            <a href="https://doi.org/10.64898/2026.10.17.759777" target="_blank" class="button is-rounded is-dark">
+              <span class="icon"><i class="fas fa-scroll"></i></span><span>bioRxiv</span>
+            </a>
+            <a href="static/paper.pdf" target="_blank" class="button is-rounded is-dark">
+              <span class="icon"><i class="fas fa-file-pdf"></i></span><span>PDF</span>
+            </a>
+            <a href="https://github.com/JeongNeuro/reversal-learning-eeg" target="_blank" class="button is-rounded is-dark">
+              <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+            </a>
+            <a href="https://osf.io/qvb9p" target="_blank" class="button is-rounded is-dark">
+              <span class="icon"><i class="fas fa-clipboard-check"></i></span><span>Preregistration</span>
+            </a>
+            <a href="#korean" class="button is-rounded is-dark">
+              <span class="icon"><i class="fas fa-language"></i></span><span>한국어 요약</span>
+            </a>
+            <a href="#appendix" class="button is-rounded is-dark">
+              <span class="icon"><i class="fas fa-layer-group"></i></span><span>Appendix</span>
+            </a>
+            <a href="#bibtex" class="button is-rounded is-dark">
+              <span class="icon"><i class="fas fa-quote-right"></i></span><span>BibTeX</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEASER ============ -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <figure class="paper-fig" style="margin-top:0;">
+        <img src="static/images/fig1_task.jpg" alt="Probabilistic reversal learning task and reversal schedule">
+      </figure>
+      <h2 class="subtitle has-text-centered" style="font-size:1.05rem;margin-top:1rem;line-height:1.6;">
+        Adults with developmental disabilities, including intellectual disability, made a similar <i>number</i> of errors
+        after unannounced rule changes, but the errors leaned in <span class="c-red"><b>opposite directions</b></span>.
+        In exploratory analyses, the leaning was associated with the <b>frontal resting-state aperiodic exponent</b>,
+        recorded with a 14-channel wireless headset at a community day-service center.
+      </h2>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABSTRACT ============ -->
+<section class="section section-alt">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Unannounced changes in rules or environments often precede challenging behavior and limit community participation
+            for adults with developmental disabilities, yet their responses to change have rarely been quantified directly.
+            We recruited adults with developmental disabilities, including those with intellectual disability, at a community
+            day-service center. We administered a probabilistic reversal learning task and recorded resting-state
+            electroencephalography (EEG) via a 14-channel wireless EEG system. Among the 12 adults who performed the task,
+            total errors were comparable across participants (range 31–57), whereas a switch bias index, contrasting
+            perseverative errors (persisting with the previously correct option) with regressive errors (failing to maintain
+            the newly correct option), ranged from −0.96 to +0.91. In the 9 participants included in resting-state EEG
+            analyses, a flatter aperiodic spectrum over the frontal cluster (preregistered, but selected as the focus post hoc)
+            was associated with fewer switches after negative feedback (ρ = .80) and more perseverative errors (ρ = −.72).
+            The preregistered parieto-occipital cluster showed the same direction (ρ = .69, 95% confidence interval [−.11, .97],
+            <i>n</i> = 8), which was opposite to the preregistered prediction. Frontal alpha peak amplitude was associated with
+            accuracy (ρ = .77), and the between-run reliability of resting-state measures was .82–.99. These findings provide
+            preliminary evidence that EEG recorded in community settings can capture individual differences in how people
+            respond to change. Field measurement that includes people with intellectual disability may help extend the evidence
+            base for the Sustainable Development Goals of good health and well-being (SDG 3) and reduced inequalities (SDG 10).
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KOREAN SUMMARY ============ -->
+<section class="section ko-summary" id="korean" lang="ko">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">한국어 요약</h2>
+    <div class="ko-box content">
+      <span class="ko-badge">예고 없는 규칙 변화에 대한 발달장애 성인의 반응: 소비자용 EEG를 활용한 지역사회 기반 예비 연구</span>
+
+      <h4>연구 배경</h4>
+      <p>
+        예고 없는 규칙·환경 변화는 발달장애 성인의 도전적 행동에 앞서 나타나고 지역사회 참여를 제한하는 경우가 많습니다.
+        그러나 변화에 대한 이들의 반응을 직접 측정한 연구는 드물고, 인지 유연성 연구는 대개 지적장애인을 표본에서 제외해 왔습니다.
+      </p>
+
+      <h4>방법</h4>
+      <p>
+        지역사회 주간활동센터에서 지적장애인을 포함한 발달장애 성인을 모집했습니다. 약 20분 세션 동안 14채널 무선 EEG(Emotiv EPOC X)로
+        눈 감은 안정 상태 뇌파를 90초씩 두 번 측정하고, 정답이 예고 없이 5번 바뀌는 120시행 probabilistic reversal learning 과제를 실시했습니다.
+        반전 후 오류는 <b class="c-red">perseverative</b>(이전 정답을 고수)와 <b class="c-blue">regressive</b>(새 정답을 고른 뒤 이전 정답으로 되돌아감)로
+        나누고, 둘의 균형을 switch bias index(SBI)로 요약했습니다. 가설과 분석 계획은 OSF에 사전등록했습니다.
+      </p>
+
+      <h4>주요 결과</h4>
+      <ul>
+        <li><b>같은 오류 수, 반대 방향:</b> 과제를 수행한 12명의 총 오류 수는 비슷했지만(31–57), SBI는 −0.96부터 +0.91까지 퍼져 있었습니다. 집단 평균(+0.51)만 보면 perseverative 우세 참가자 2명이 가려집니다.</li>
+        <li><b>안정 상태 EEG와 반응 방향:</b> 전두부 aperiodic spectrum이 평평할수록 부정적 피드백 뒤 선택을 덜 바꾸고(ρ = .80) perseverative 오류가 많았습니다(ρ = −.72). 탐색적 분석이며, 사전등록된 예측과 반대 방향입니다.</li>
+        <li><b>alpha와 수행 수준:</b> 전두부 alpha peak 진폭이 클수록 정확도가 높고(ρ = .77) 새 규칙에 더 빨리 도달했습니다.</li>
+        <li><b>현장 측정의 신뢰도:</b> 소비자용 헤드셋으로도 안정 상태 지표의 run 간 신뢰도(ICC)가 .82–.99로 높았고, 사전등록한 실행 가능성 기준 대부분을 충족했습니다.</li>
+      </ul>
+
+      <h4>의의와 한계</h4>
+      <p>
+        이 결과는 지역사회 현장에서 측정한 EEG로 변화에 대한 개인차를 포착할 수 있다는 예비 근거이며, 건강과 웰빙(SDG 3)과 불평등 감소(SDG 10)를 위한
+        근거 기반을 넓히는 데 기여할 수 있습니다. 다만 표본이 9–15명으로 작고, 비교 집단이 없으며, 공식 IRB 심의를 거치지 않았으므로 결과는 예비 관찰로 읽어야 합니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEY FINDINGS ============ -->
+<section class="section section-alt">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Key Findings</h2>
+    <div class="columns is-multiline">
+      <div class="column is-4">
+        <div class="finding">
+          <div class="num c-red">−0.96 → +0.91</div>
+          <div class="lbl">Switch bias index range</div>
+          <p>Total errors were similar (31–57), but the <b>type</b> of error split toward perseveration or regression.
+             Group averages hid two perseverative-dominant participants.</p>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="finding">
+          <div class="num c-blue">ρ = .80</div>
+          <div class="lbl">Frontal exponent × lose-shift</div>
+          <p>A <b>flatter</b> resting spectrum went with fewer switches after negative feedback and more perseverative
+             errors (exploratory; opposite to the preregistered prediction).</p>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="finding">
+          <div class="num c-green">ICC .82–.99</div>
+          <div class="lbl">Between-run reliability</div>
+          <p>With a consumer-grade headset, in a 20-min session without sedation, key resting measures were highly
+             reliable within the session.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STUDY DESIGN ============ -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Study Design</h2>
+    <div class="content has-text-justified">
+      <p>
+        Sessions took place at a community day-service center. Eligibility required a registered developmental disability
+        and the ability to use a mouse; diagnosis and intellectual level were <b>not</b> exclusion criteria. Each session
+        lasted about 20 minutes: consent, headset fitting (Emotiv EPOC X, 14 channels), two 90-s eyes-closed resting runs,
+        practice, and 120 trials of a probabilistic reversal learning task with five unannounced reversals.
+      </p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>recruited</span></div>
+      <div class="stat"><b>12</b><span>behavior</span></div>
+      <div class="stat"><b>9</b><span>resting-state EEG</span></div>
+      <div class="stat"><b>10</b><span>task EEG</span></div>
+      <div class="stat"><b>120</b><span>trials · 5 reversals</span></div>
+      <div class="stat"><b>80 / 0</b><span>reward schedule</span></div>
+    </div>
+    <figure class="paper-fig">
+      <img src="static/images/fig2_flow.jpg" alt="Session procedure and participant flow">
+      <figcaption><b>Session procedure and participant flow.</b> The top row shows the order of procedures; boxes below
+        give exclusions at each stage.</figcaption>
+    </figure>
+
+    <h3 class="title is-4">Two kinds of error after a reversal</h3>
+    <div class="content has-text-justified">
+      <p>
+        After the rule changes, an error made <i>before</i> the new option is first chosen is <b class="c-red">perseverative</b>
+        (staying with the old option). An error made <i>after</i> that is <b class="c-blue">regressive</b> (returning to the old
+        option). The switch bias index summarizes the balance:
+      </p>
+      <p class="has-text-centered">$$\mathrm{SBI} = \frac{N_\mathrm{reg} - N_\mathrm{pers}}{N_\mathrm{reg} + N_\mathrm{pers}}$$</p>
+    </div>
+    <div class="sbi-bar">
+      <div class="sbi-dot" style="left:1.75%"><span>004</span></div>
+      <div class="sbi-dot" style="left:75.5%"><span>group mean +0.51</span></div>
+      <div class="sbi-dot" style="left:95.45%"><span>003</span></div>
+    </div>
+    <div class="sbi-ends"><span>−1 · mostly perseverative</span><span>+1 · mostly regressive</span></div>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section class="section section-alt">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Results</h2>
+
+    <h3 class="title is-4">1. Same number of errors, opposite directions</h3>
+    <div class="content has-text-justified">
+      <p>
+        Total errors were relatively uniform (<i>M</i> = 40.2, range 31–57), but perseverative and regressive counts were
+        strongly negatively correlated (ρ = −.86). Participant 004 chose the same shape on 118 of 120 trials and held it
+        through four reversals, whereas 003 switched on about every second trial. Their totals (57 and 42) did not capture
+        this difference.
+      </p>
+    </div>
+    <figure class="paper-fig">
+      <img src="static/images/fig3_errors.jpg" alt="Distribution of error types by participant">
+      <figcaption><b>Distribution of error types.</b> (a) Trial records by participant; red = perseverative, blue = regressive.
+        Participants are ordered by switch bias index. (b) Error counts by participant.</figcaption>
+    </figure>
+
+    <h3 class="title is-4">2. Resting-state EEG and behavior</h3>
+    <div class="content has-text-justified">
+      <p>
+        Two frontal resting-state measures were associated with distinct aspects of post-reversal behavior. The
+        <b>aperiodic exponent</b> tracked the <i>direction</i> of responses (lose-shift ρ = .80 [.35, .96]; perseverative
+        errors ρ = −.72; switch bias ρ = .72), while <b>alpha peak amplitude</b> tracked the <i>level</i> of performance
+        (accuracy ρ = .77; trials to recover ρ = −.85). Leave-one-out estimates for lose-shift stayed between .74 and .84.
+      </p>
+    </div>
+    <figure class="paper-fig">
+      <img src="static/images/fig4_eeg_behavior.jpg" alt="Resting-state EEG and behavior">
+      <figcaption><b>Resting-state EEG and behavior.</b> (a–c) Frontal spectra, aperiodic-removed spectra and individual fits.
+        (d–h) Associations between resting-state and behavioral measures (<i>n</i> = 9). (i) Exponent × switch bias by cluster.
+        (j) Simple and partial correlations.</figcaption>
+    </figure>
+    <div class="note-box">
+      <b>How to read this.</b> The frontal cluster was chosen as the focus after inspecting the data, and these analyses
+      were exploratory. In the preregistered parieto-occipital cluster the association had the same sign
+      (ρ = .69 [−.11, .97], <i>n</i> = 8). The direction was opposite to the preregistered excitation–inhibition prediction
+      and is more consistent with a post hoc neural-noise account, which needs direct testing.
+    </div>
+
+    <h3 class="title is-4">3. From rest to task</h3>
+    <div class="content has-text-justified">
+      <p>
+        When the task began, frontal relative alpha power decreased (.227 → .124; 9 of 10 participants) and alpha
+        phase-locking decreased in all 10 participants, with 80 of 91 electrode pairs showing a decrease. Because rest was
+        eyes-closed and the task eyes-open, part of this change may reflect eye opening alone.
+      </p>
+    </div>
+    <figure class="paper-fig">
+      <img src="static/images/fig5_rest_task.jpg" alt="Change from rest to task">
+      <figcaption><b>Change from rest to task.</b> (a) Frontal spectra with topographies by band. (b) Paired <i>t</i> by
+        electrode and frequency. (c) Alpha phase-locking value by region. (d) Change in alpha PLV by electrode pair.
+        (e) Intraclass correlations between the two resting runs.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ FEASIBILITY ============ -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Feasibility in a Community Setting</h2>
+    <div class="table-container">
+      <table class="table is-fullwidth is-hoverable feas">
+        <thead><tr><th></th><th>Criterion</th><th>Result</th><th>Threshold</th><th>Outcome</th></tr></thead>
+        <tbody>
+          <tr><td>F1</td><td>Recruitment (completed sessions)</td><td>15</td><td>≥ 10</td><td><span class="tag is-met">Met</span></td></tr>
+          <tr><td>F2</td><td>Practice pass</td><td>12/15 (80.0%)</td><td>≥ 70%</td><td><span class="tag is-met">Met</span></td></tr>
+          <tr><td>F3</td><td>EEG yield (parieto-occipital)</td><td>Preregistered rule, 60 s: 12/15 (80.0%)<br><span style="color:var(--muted)">Manuscript spec., 60 s: 6/15 (40.0%)</span></td><td>≥ 80%</td><td><span class="tag is-partial">Met under preregistered rule</span></td></tr>
+          <tr><td>F4</td><td>Between-run reliability</td><td>ICC .82–.99</td><td>—</td><td>—</td></tr>
+          <tr><td>F5</td><td>Retention (withdrawal)</td><td>1/16 (6.2%)</td><td>&lt; 20%</td><td><span class="tag is-met">Met</span></td></tr>
+          <tr><td>F6</td><td>Engagement (median non-response)</td><td>1.4%</td><td>&lt; 10%</td><td><span class="tag is-met">Met</span></td></tr>
+          <tr><td>F7</td><td>Model fit (better than random)</td><td>BIC 7/12 (58.3%)</td><td>≥ 80% (PSIS-LOO)</td><td><span class="tag is-partial">Preregistered index not computable</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="is-size-7" style="color:var(--muted);">Adapted from Table 2 of the preprint. Data loss arose mainly from poor
+      electrode–skin contact at P8 and AF4.</p>
+  </div>
+</section>
+
+<!-- ============ LIMITATIONS & CONCLUSION ============ -->
+<section class="section section-alt">
+  <div class="container is-max-desktop">
+    <div class="columns">
+      <div class="column">
+        <h2 class="title is-3">Limitations</h2>
+        <div class="content">
+          <ul>
+            <li>Small samples (9–15); only two perseverative-dominant participants.</li>
+            <li>Preregistration targeted autistic adults; the sample had registered developmental disabilities (4 with autism) and no comparison group.</li>
+            <li>Eyes-closed rest vs eyes-open task; no midline electrodes; fixed reference.</li>
+            <li>Interpretations of results opposite to the prediction are post hoc.</li>
+            <li>No formal IRB review; results are preliminary observations, and raw data are not shared.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="column">
+        <h2 class="title is-3">Conclusion</h2>
+        <div class="content has-text-justified">
+          <p>
+            Using mobile EEG in a community setting, we measured behavior and resting-state EEG together in adults with
+            developmental disabilities, including those with intellectual disability. Responses after reversals diverged
+            toward opposite poles, and this divergence was associated with the frontal aperiodic exponent in exploratory
+            analyses. The study offers effect sizes and design requirements for larger, multi-center studies, and a
+            practical route for including people who have been left out of research in the evidence about them
+            (<b>SDG 3</b>, <b>SDG 10</b>).
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPENDIX ============ -->
+<section class="section" id="appendix">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Supplementary Appendix</h2>
+    <p class="has-text-centered tnote" style="margin-bottom:1.4rem;">Click a section to expand. Section numbers (§) refer to the
+      <a href="https://osf.io/qvb9p" target="_blank">OSF registration</a>. Full Table S4 (all estimates, P and q values) is in the
+      <a href="static/paper.pdf" target="_blank">PDF</a>.</p>
+
+    <!-- Appendix 1 -->
+    <details class="appx">
+      <summary><span>Appendix 1 <small>Analysis samples and deviations from the preregistration</small></span></summary>
+      <div class="appx-body">
+        <h4>Table S1. Deviations from the preregistration</h4>
+        <div class="table-container">
+          <table class="table is-fullwidth is-striped appx">
+            <thead><tr><th>Item</th><th>Preregistration</th><th>This manuscript</th><th>Type</th></tr></thead>
+            <tbody>
+              <tr><td>RBQ-2A response scale</td><td>Items 1–6, 13–19 on 4 points; 7–12, 20 on 3 points (§18.7)</td><td>All items on 3 points</td><td><span class="tag is-partial">Administration change</span></td></tr>
+              <tr><td>Sample definition</td><td>Adults with an autism diagnosis (§1, §12)</td><td>Adults with a registered developmental disability</td><td><span class="tag is-partial">Criterion changed</span></td></tr>
+              <tr><td>Exclusion criteria</td><td>Four criteria, all analyses (§35.3)</td><td>Behavior: 12 in text, 9 reported alongside · EEG: win-stay only</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Scope of epoch rejection</td><td>Channels contributing to the cluster (§28)</td><td>Manuscript spec.: all retained channels · preregistered analyses: preregistered rule</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Minimum data</td><td>60 s per run (§28.7)</td><td>30 s</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Re-referencing</td><td>Common average primary (§26)</td><td>Original reference</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Amplitude criterion</td><td>150 µV primary (§28.4)</td><td>200 µV; 250 µV added to grid</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Bad channels</td><td>SD, upper 3× / lower 0.1×, 0.5-Hz high-passed (§28.1)</td><td>Median peak-to-peak, lower 0.2×, 1–45 Hz copy with 60-Hz notch</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Offline notch</td><td>None (§27)</td><td>60 Hz on the bad-channel copy</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Fit failure</td><td>R² &lt; .90 or error &gt; .10 (§32.5)</td><td>R² &lt; .85 only</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Alpha definition</td><td>Mean of flattened log₁₀ spectrum, 8–13 Hz (§18.4)</td><td>Task comparison: as preregistered · correlations: peak amplitude 7–14 Hz</td><td><span class="tag">Post hoc (correlations)</span></td></tr>
+              <tr><td>Specification grid</td><td>144 cells including cluster (§32.4)</td><td>144-cell grid reported; separate 96-cell frontal-only grid added</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>W1</td><td>Linear mixed model with covariates (§32.1)</td><td>Preregistered model</td><td><span class="tag is-back">Returned to prereg.</span></td></tr>
+              <tr><td>W2</td><td>Mixed model, four clusters, three-level contrast (§29.3, §32.1)</td><td>Preregistered settings</td><td><span class="tag is-back">Returned to prereg.</span></td></tr>
+              <tr><td>Degrees of freedom</td><td>Satterthwaite (§32.1)</td><td>Wald intervals + cluster bootstrap</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Reinforcement learning</td><td>Hierarchical Bayesian (Stan; §32.3)</td><td>Maximum likelihood per participant; κ withdrawn</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>§36.2 trial-level analysis</td><td>Mixed-effects logistic (details unspecified)</td><td>Parieto-occipital, −300 to −100 ms, 8–13 Hz, within-person z; four estimation methods</td><td><span class="tag">Unspecified items set</span></td></tr>
+              <tr><td>Statistical decisions</td><td>No significance decisions (§34)</td><td>Estimation-based; P and family-wise FDR q reported</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Scatter plots</td><td>Labeled by participant (§32.2)</td><td>Least-squares lines with bootstrap 95% bands added</td><td><span class="tag">Post hoc</span></td></tr>
+              <tr><td>Two-stage procedure</td><td>Stage 1 released as Registration Update (§23.2)</td><td>Not performed</td><td><span class="tag">Post hoc</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>Robustness</h4>
+        <div class="content has-text-justified">
+          <p>
+            The frontal exponent × lose-shift association was largely insensitive to analytic choices: leave-one-out
+            estimates ranged from .738 to .838 (.790 without 004); reinstating 009 gave .766 [.27, .94] (<i>n</i> = 10); and
+            applying no exclusion criteria gave .655 [.16, .87] (<i>n</i> = 12). The association with the switch bias index
+            ranged from .595 to .833 in leave-one-out analyses and was .612 [−.22, .91] at <i>n</i> = 10, but weakened to
+            .112 [−.52, .73] at <i>n</i> = 12.
+          </p>
+          <p>
+            In the preregistered 144-cell specification grid, all 41 specifications meeting the minimum of eight participants
+            gave positive estimates (median +0.50, range +0.26 to +0.78). Across all 144, 119 (0.826) matched the sign of the
+            preregistered specification, short of the preregistered 0.90 criterion; all 25 opposite-sign specifications were
+            below the minimum sample size. With a 30-s minimum, the proportions were 0.896 (all 144) and 1.000 (76 meeting the minimum).
+          </p>
+          <p>
+            Age was not associated with the frontal exponent (ρ = −.301 [−.75, .28], <i>n</i> = 15) but was associated with the
+            occipital (O1, O2) exponent (ρ = −.592 [−.88, −.11], <i>n</i> = 14). Under the preregistered primary specification
+            (<i>n</i> = 8) ρ = +.69; lowering the minimum to 30 s gave ρ = +.67 [−.11, .98] (<i>n</i> = 9). With independent
+            component analysis, the direction of the primary associations was unchanged (exponent × lose-shift .803 → .739).
+          </p>
+        </div>
+
+        <h4>Table S2. Participant-level values, ordered by switch bias index</h4>
+        <div class="table-container">
+          <table class="table is-fullwidth is-narrow appx num">
+            <thead><tr><th>ID</th><th>Pers.</th><th>Reg.</th><th>SBI</th><th>Lose-shift</th><th>Accuracy</th><th>Frontal exp.</th><th>Alpha peak</th><th>Occipital exp.</th><th>PO exp.</th></tr></thead>
+            <tbody>
+              <tr><td>008<sup>a</sup></td><td>2</td><td>42</td><td>+0.91</td><td>0.55</td><td>0.52</td><td>0.91</td><td>0.93</td><td>2.02</td><td>1.79</td></tr>
+              <tr><td>003</td><td>2</td><td>40</td><td>+0.90</td><td>0.62</td><td>0.60</td><td>1.33</td><td>0.64</td><td>0.67</td><td>0.66</td></tr>
+              <tr><td>007<sup>a</sup></td><td>3</td><td>42</td><td>+0.87</td><td>0.55</td><td>0.56</td><td>0.59</td><td>0.25</td><td>—</td><td>—</td></tr>
+              <tr><td>009<sup>a</sup></td><td>3</td><td>31</td><td>+0.82</td><td>0.59</td><td>0.56</td><td>1.39</td><td>0.54</td><td>1.12</td><td>1.12</td></tr>
+              <tr><td>006</td><td>4</td><td>29</td><td>+0.76</td><td>0.79</td><td>0.61</td><td>1.65</td><td>0.85</td><td>1.54</td><td>1.52</td></tr>
+              <tr><td>002</td><td>4</td><td>27</td><td>+0.74</td><td>0.77</td><td>0.70</td><td>1.90</td><td>0.96</td><td>1.68</td><td>1.63</td></tr>
+              <tr><td>016</td><td>5</td><td>32</td><td>+0.73</td><td>0.58</td><td>0.61</td><td>1.67</td><td>1.22</td><td>1.68</td><td>1.65</td></tr>
+              <tr><td>001</td><td>5</td><td>30</td><td>+0.71</td><td>0.54</td><td>0.64</td><td>1.42</td><td>0.87</td><td>0.67</td><td>0.76</td></tr>
+              <tr><td>014</td><td>7</td><td>27</td><td>+0.59</td><td>0.54</td><td>0.63</td><td>1.32</td><td>0.99</td><td>1.58</td><td>1.48</td></tr>
+              <tr><td>012</td><td>18</td><td>27</td><td>+0.20</td><td>0.31</td><td>0.58</td><td>0.71</td><td>0.41</td><td>0.51</td><td>0.46</td></tr>
+              <tr class="divider"><td>005</td><td>26</td><td>19</td><td>−0.16</td><td>0.21</td><td>0.62</td><td>0.82</td><td>0.86</td><td>0.83</td><td>0.75</td></tr>
+              <tr><td>004</td><td>56</td><td>1</td><td>−0.96</td><td>0.04</td><td>0.52</td><td>1.27</td><td>0.55</td><td>0.21</td><td>0.34</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tnote">
+          The line separates regressive-dominant from perseverative-dominant participants. <sup>a</sup>Excluded from EEG analyses:
+          007 (only one resting run met quality criteria; also met the reaction-time exclusion), 008 (win-stay .595) and 009
+          (win-stay .538); their EEG values are shown for reference. Pers. = perseverative errors; Reg. = regressive errors;
+          exp. = aperiodic exponent; PO = parieto-occipital. In the 9 participants meeting all four preregistered criteria
+          (Table S3 in the PDF), mean SBI was +0.39 [−0.02, 0.72] and SBI correlated with overall switch rate at ρ = .95.
+        </p>
+      </div>
+    </details>
+
+    <!-- Appendix 2 -->
+    <details class="appx">
+      <summary><span>Appendix 2 <small>Supplementary behavioral analyses</small></span></summary>
+      <div class="appx-body content has-text-justified">
+        <h4>Reinforcement learning model</h4>
+        <p>
+          The preregistered model (η<sub>rew</sub>, η<sub>unrew</sub>, β, κ; κ as a co-primary outcome) was estimated by
+          maximum likelihood per participant instead of hierarchical Bayesian estimation. Parameter recovery for κ in simulated
+          data was good (+.924, above the 0.60 criterion), but in the observed data learning rates converged to their bounds and
+          inverse temperatures diverged, so the parameters could not be identified. With 120 trials and five reversals, κ was
+          withdrawn and replaced by the lose-shift rate. The model fit better than random choice for 7 of 12 participants
+          (58.3%) by BIC, below the preregistered 80% (F7).
+        </p>
+        <h4>RBQ-2A and task measures</h4>
+        <p>
+          Informant-reported RBQ-2A sameness scores showed only wide-interval associations with task measures (switch bias index
+          ρ = −.25 [−.80, .45]; perseverative errors +.20 [−.51, .78]; regressive errors −.24 [−.81, .41]; lose-shift −.06
+          [−.70, .62]; all <i>n</i> = 12), and the preregistered sensitivity scoring gave nearly identical values. Scores lay near
+          the floor (13–18 of 13–39) and internal consistency was low (Cronbach's α = .38). Because 4-point items were
+          administered on a 3-point scale, scores are not on the original metric.
+        </p>
+      </div>
+    </details>
+
+    <!-- Appendix 3 -->
+    <details class="appx">
+      <summary><span>Appendix 3 <small>Supplementary EEG analyses</small></span></summary>
+      <div class="appx-body">
+        <figure class="paper-fig">
+          <img src="static/images/figS1_topography.jpg" alt="Group mean channel relative alpha power and aperiodic exponent">
+          <figcaption><b>Figure S1.</b> Group means (<i>n</i> = 15) of channel relative alpha power (a) and aperiodic exponent (b).
+            Red marks the two occipital electrodes in a and the two temporal electrodes in b.</figcaption>
+        </figure>
+        <div class="content has-text-justified">
+          <h4>Validity and stability</h4>
+          <p>
+            Under the preregistered specification, parieto-occipital yield was 12/15 (80.0%) at a 60-s minimum and the
+            between-run ICC for the exponent was .959 [.88, .99]. Under the manuscript specification, parieto-occipital ICCs were
+            .984 for the exponent and .863 for alpha peak amplitude (<i>n</i> = 11). The exponent was slightly lower in the second
+            run (parieto-occipital −0.058; frontal −0.080), which this design cannot separate from adaptation or measurement
+            instability. The median proportion of rejected epochs per run was 35.0% (range 0.0–77.5%). An alpha peak was fitted in
+            168 of 196 channels (85.7%) but rarely for 007 and 012, whose peak measures should be considered unstable.
+          </p>
+          <h4>Spectral and network changes during the task</h4>
+          <p>
+            Frontal periodic alpha (preregistered definition) decreased from .477 to .190 (−0.287 [−0.407, −0.162], 7 of 8
+            participants). Alpha peak amplitude decreased in the occipital (1.160 → 0.512) and frontal (0.806 → 0.387) clusters.
+            Frontal relative delta increased (.157 → .200), while intervals for theta, beta and gamma included zero; peak frequency
+            shifted in opposite directions by region, so no frequency shift can be determined. Alpha PLV decreased in every region
+            (frontal −0.068, fronto-posterior −0.059, posterior −0.055, central −0.048), characteristic path length increased
+            (1.91 → 2.11), clustering coefficient decreased (.618 → .581), and suprathreshold connections decreased (6.17 → 3.75;
+            all 10 participants).
+          </p>
+          <h4>Within-person hypotheses</h4>
+          <p>
+            <b>W1.</b> The exponent in the eight trials after each reversal was +0.033 [−0.033, 0.099] higher than in the eight
+            trials before it at parieto-occipital sites (9 participants, 36 pairs, P = .32); between-participant variance was about
+            22 times the within-participant variance between window pairs.
+            <b>W2.</b> Feedback-locked theta (200–500 ms, 4–8 Hz) differed little between unrewarded and rewarded trials
+            (frontal −0.11 dB [−0.68, 0.46], <i>n</i> = 10). In the three-level contrast (<i>n</i> = 8), frontal theta relative to
+            rewarded-correct trials was −0.59 dB for unrewarded-correct and −0.24 dB for unrewarded-incorrect trials
+            (q = .24 and .66).
+          </p>
+          <h4>Multivariate correspondence and pre-stimulus alpha</h4>
+          <p>
+            Mantel tests between behavioral and EEG distance matrices showed no correspondence (frontal ρ = −.06,
+            parieto-occipital −.05, <i>n</i> = 9), though this sample size cannot establish absence. In a trial-level
+            mixed-effects logistic model (9 participants, 994 trials), pre-stimulus parieto-occipital alpha did not predict
+            switching (OR 0.95 [0.83, 1.10] per SD); non-primary clusters showed larger effects in the same direction
+            (e.g., frontal 0.83 [0.72, 0.96]), which remain exploratory.
+          </p>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ BIBTEX ============ -->
+<section class="section section-alt" id="bibtex">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">BibTeX</h2>
+    <div style="position:relative;">
+      <button class="button is-small copy-btn" onclick="copyBib(this)"><span class="icon"><i class="far fa-copy"></i></span><span>Copy</span></button>
+<pre class="bib" id="bibtext">@article{jeong2026responses,
+  title   = {Responses to unannounced rule changes in adults with developmental disabilities:
+             A community-based pilot study with consumer-grade {EEG}},
+  author  = {Jeong, Yunjeong and Hyun, Suho},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.10.17.759777},
+  url     = {https://doi.org/10.64898/2026.10.17.759777}
+}</pre>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container is-max-desktop">
+    <div class="content has-text-centered is-size-7" style="color:var(--muted);">
+      <p>
+        Supported by the Social Engagement Fund of the Institute for Global Engagement &amp; Empowerment, Yonsei University.<br>
+        Figures are reproduced from the authors' preprint, which has not been peer reviewed. This page layout is inspired by the
+        <a href="https://github.com/nerfies/nerfies.github.io" target="_blank">Nerfies</a> project page template
+        (CC BY-SA 4.0).
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div id="lightbox" onclick="this.classList.remove('open')"><img alt=""></div>
+
+<script>
+  document.querySelectorAll('figure.paper-fig img').forEach(function (img) {
+    img.addEventListener('click', function () {
+      var lb = document.getElementById('lightbox');
+      lb.querySelector('img').src = img.src;
+      lb.classList.add('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+  });
+  // open an appendix when linked directly
+  document.querySelector('a[href="#appendix"]').addEventListener('click', function () {
+    var first = document.querySelector('details.appx'); if (first) first.open = true;
+  });
+  function copyBib(btn) {
+    var t = document.getElementById('bibtext').innerText;
+    var label = btn.querySelector('span:last-child');
+    var done = function () { label.textContent = 'Copied'; setTimeout(function(){ label.textContent = 'Copy'; }, 1500); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(t).then(done, done); } else { done(); }
+  }
+</script>
+</body>
+</html>
